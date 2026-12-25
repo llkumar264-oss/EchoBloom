@@ -4,6 +4,12 @@
 
 LightHouse × Serverpod · Challenge 02 · Superpowers in Your Pocket
 
+## Serverpod Cloud deployment
+
+Team NeuralX · EchoBloom
+
+On Windows with Serverpod CLI installed, run **DEPLOY.cmd** from a clean checkout after restoring dependencies. Sign in through the official Serverpod Console and keep PostgreSQL enabled. For updates, use the same linked project. Open the web URL printed after successful deployment. The API URL serves method calls only.
+
 ## Run on this PC
 
 Double-click **START.cmd**. The studio opens at [localhost:8082](http://localhost:8082/). An existing EchoBloom instance opens immediately. A cold start may take a minute. Leave the new console open during the demo. Use Ctrl+C in that console to stop a foreground launch.
