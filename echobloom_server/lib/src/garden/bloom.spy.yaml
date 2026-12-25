@@ -1,0 +1,9 @@
+class: Bloom
+table: bloom
+fields:
+  title: String
+  artist: String
+  source: String
+  signature: List<int>
+  parentId: int?
+  created: DateTime

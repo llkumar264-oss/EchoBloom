@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#0a0911" />
+    <title>EchoBloom — Sound garden</title>
+    <link rel="icon" href="/assets/mark.svg" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <link
+      rel="preload"
+      href="/assets/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/serif.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a href="#studio" class="brand"
+          ><img src="/assets/mark.svg" width="41" alt="" />EchoBloom</a
+        >
+        <nav>
+          <a href="#studio"><i data-icon="audio-lines"></i>Studio</a
+          ><a href="#garden"><i data-icon="flower-2"></i>Garden</a
+          ><a href="#mine"><i data-icon="heart"></i>My blooms</a>
+        </nav>
+        <div class="tools">
+          <button data-action="help" aria-label="How it works">
+            <i data-icon="circle-help"></i><span>How it works</span></button
+          ><button
+            class="avatar"
+            data-action="profile"
+            title="Your profile"
+            aria-label="Your profile"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="studio">
+        <canvas id="sky" aria-hidden="true"></canvas>
+        <div class="wrap hero">
+          <div id="intro"></div>
+          <div id="stage">
+            <div class="art">
+              <canvas
+                id="bloom"
+                width="1350"
+                height="1130"
+                role="img"
+                aria-label="Generative flower"
+              ></canvas>
+            </div>
+            <div class="select"></div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap gallery">
+        <div class="row heading">
+          <h2 id="label">Community garden</h2>
+          <span id="status"></span
+          ><button class="end" id="more" data-action="garden">
+            View all <i data-icon="arrow-right"></i>
+          </button>
+        </div>
+        <div id="filters"></div>
+        <div class="grid"></div>
+        <div id="pagination"></div>
+      </section>
+    </main>
+    <footer class="wrap">
+      EchoBloom <span>Grown with sound · Powered by Serverpod</span>
+    </footer>
+    <dialog>
+      <button class="close round" data-action="close" aria-label="Close">
+        <i data-icon="x"></i>
+      </button>
+      <div id="content"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script type="module" src="/assets/app.mjs"></script>
+  </body>
+</html>
