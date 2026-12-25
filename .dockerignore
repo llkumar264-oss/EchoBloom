@@ -1,0 +1,8 @@
+.git
+**/.dart_tool
+**/.serverpod
+**/config/passwords.yaml
+**/config/firebase_service_account_key.json
+**/.env*
+**/build
+.scloud
